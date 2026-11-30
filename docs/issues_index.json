@@ -1,5 +1,13 @@
 [
  {
+  "number": 27,
+  "date": "2026-11-30",
+  "iso": "2026-11-30T08:48:35.979084+00:00",
+  "title": "Forward Pass \u2014 Issue 27 (Nov 30, 2026)",
+  "path": "issues/issue-27.html",
+  "summary": "6 papers, 7 industry updates \u2014 CALD: a label-free alarm for harmful distribution shift in TabPFN/TabICL, using a short decoder fine-tune."
+ },
+ {
   "number": 26,
   "date": "2026-11-23",
   "iso": "2026-11-23T08:51:32.494475+00:00",
